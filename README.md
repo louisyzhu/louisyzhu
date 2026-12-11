@@ -79,6 +79,8 @@ Also worth a look. [Agent-based labour market](https://github.com/louisyzhu/abm-
 
 ### Research roles, talks and service
 
+AI Evaluation Research Intern, L2-Bench, Oxford University Press, since December 2026. I built the first Mandarin Chinese extension of L2-Bench, OUP's 1,000-task LLM benchmark for second-language education, and led its evaluation and measurement workstream in a team of three. I engineered a multi-provider evaluation harness (Amazon Bedrock, Fireworks, Gemini) with rubric-based LLM-as-a-judge grading, automatic truncation recovery and full verdict logging, and I am first author of the 26-page technical report presented to the L2-Bench research team.
+
 Research Assistant to Prof. Elliott Ash, [Center for Law & Economics, ETH Zurich](https://lawecon.ethz.ch/), since August 2026. I audit the evaluation and data layers of [Relit](https://relit.ink/), the group's LLM pipeline that checks economics manuscripts against the literature they cite, through code review and data-source analysis reported as issues and commits to the group's codebase.
 
 Core contributor, [EvalEval Coalition](https://evalevalai.com). The Science of Evaluation paper, on validity and evidentiary standards, and Every Agent Ever, the coalition's reporting schema for agent evaluation runs.
